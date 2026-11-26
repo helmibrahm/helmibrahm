@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="364" height="28" viewBox="0 0 364 28" role="img" aria-labelledby="tool-title">
+  <title id="tool-title">Core tools: Linux, Docker, GitLab CI/CD, and Bash</title>
+  <g fill="#1e293b" stroke="#475569">
+    <rect x="0.5" y="1.5" width="67" height="25" rx="5"/>
+    <rect x="76.5" y="1.5" width="81" height="25" rx="5"/>
+    <rect x="166.5" y="1.5" width="119" height="25" rx="5"/>
+    <rect x="294.5" y="1.5" width="69" height="25" rx="5"/>
+  </g>
+  <g fill="#f8fafc" font-family="system-ui, sans-serif" font-size="13" font-weight="600" text-anchor="middle">
+    <text x="34" y="18.5">Linux</text>
+    <text x="117" y="18.5">Docker</text>
+    <text x="226" y="18.5">GitLab CI/CD</text>
+    <text x="329" y="18.5">Bash</text>
+  </g>
+</svg>
