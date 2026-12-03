@@ -48,4 +48,4 @@ I'm exploring hybrid networking, reproducible self-hosted deployments, and how t
 
 ## Contact
 
-[Personal website](https://helmi.zent.my) · [GitHub @helmibrahm](https://github.com/helmibrahm)
+[Portfolio](https://helmi.zent.my) · [GitHub @helmibrahm](https://github.com/helmibrahm)
